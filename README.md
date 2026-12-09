@@ -73,13 +73,7 @@ npm run dev
 
 Then open `http://localhost:5173` in your browser.
 
----
-
-## 📸 Screenshots
-
-*(You can add UI screenshots here to show off the interface)*
-
----
+ 
 
 ## 🔮 Future Ideas
 
@@ -97,5 +91,5 @@ This project is licensed under the **MIT License**.
 
 ## 🙌 Credits
 
-Developed by [Your Name] and contributors.  
+Developed by  Yash Muramkar  .  
 Inspired by modern UI libraries and cybersecurity challenges.
